@@ -10,4 +10,3 @@ This repository hosts release artifacts only; the application source is
 private. The in-app auto-updater also points here (`latest.json`).
 
 - Website & purchase: https://streambench.app
-- Support: support@streambench.app
